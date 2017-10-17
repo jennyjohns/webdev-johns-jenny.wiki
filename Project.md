@@ -91,7 +91,7 @@ Domain to Domain Relationships:
 * Share new findings easily
 
 #### Role 4 -> Universities/Science Teams (e.g. University of Chicago, Dark Energy Project) -> Collections of scientists
-* CRUD -- can add/remove their own papers, pictures and comments. Can search for other users/papers/pictures
+* CRUD -- can add photos and posts, can comment on others pictures/papers, can update/delete their own pictures and comments
 ##### Relationships:    
 ##### User to User:
 * Can follow other users
