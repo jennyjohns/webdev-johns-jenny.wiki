@@ -12,6 +12,7 @@ Professional users (researchers, organizations, teams/projects) will be able to 
 #### Celestial Events:  
 Space things that don’t last very long.  
 Eclipses, Comets, Auroras, Rocket Launches etc.
+
 Domain to Domain Relationships:
 * Celestial Bodies have Events
 * Mostly Earth has events, Might need to break up Earth into smaller chunks
@@ -23,11 +24,13 @@ Domain to Domain Relationships:
 * Stars have Planets, Asteroid Belts, Centaurs, etc.
 #### Album
 Pictures and other visual info. 
+
 Domain to Domain Relationships:
 * Users post pictures
 * Pictures reference celestial bodies and celestial events
 #### Publications:
 Papers, articles, etc. 
+
 Domain to Domain Relationships:
 * Users post papers
 * Papers reference celestial bodies and celestial events
