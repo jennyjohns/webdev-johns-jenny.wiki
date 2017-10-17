@@ -19,6 +19,7 @@ Domain to Domain Relationships:
 #### Celestial Bodies:
 Space things that last a long time.  
 Stars, Planets, Moons, etc. 
+
 Domain to Domain Relationships:
 * Planets have Moons, Satellites, Rings, etc.
 * Stars have Planets, Asteroid Belts, Centaurs, etc.
