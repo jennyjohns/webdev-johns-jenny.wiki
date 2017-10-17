@@ -80,7 +80,7 @@ Domain to Domain Relationships:
 ##### User to User:
 * Can follow other users
 * Can message other users
-* Create user groups?
+* Create user groups
 ##### User to Domain:
 * User posts a picture
 * Comment on papers/pictures
@@ -96,11 +96,11 @@ Domain to Domain Relationships:
 ##### User to User:
 * Can follow other users
 * Can message other users
-* Create user groups?
+* Create user groups
 ##### User to Domain:
 * User posts a picture
 * Comment on papers/pictures
-* ‘Like’ other papers/pictures?
+* ‘Like’ other papers/pictures
 ##### Goals:
 * Easily connect with other universities and scientists 
 * Easily find new research/data
